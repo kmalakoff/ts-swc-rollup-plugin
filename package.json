@@ -46,7 +46,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.0.0",
     "@types/mocha": "*",
-    "@types/node": "*",
+    "@types/node": "^16",
     "homedir-polyfill": "^1.0.3",
     "install-optional": "^1.0.20",
     "node-version-use": "*",
