@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "read-tsconfig-sync": "^1.1.0",
-    "rollup": "^4.53.4",
+    "rollup": "^5.2.1",
     "test-match": "^1.0.0",
     "ts-swc-transform": "^2.2.2"
   },
