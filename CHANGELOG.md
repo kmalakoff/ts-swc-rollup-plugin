@@ -2,7 +2,7 @@
 
 All notable changes to ts-swc-rollup-plugin are documented here.
 
-## [2.4.5] - 2026-12-28
+## [2.5.0] - 2026-12-28
 
 ### Changed
 

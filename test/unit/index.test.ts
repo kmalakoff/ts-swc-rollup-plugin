@@ -26,6 +26,7 @@ describe('plugin', () => {
     const rollup = _require('rollup').rollup;
     const bundle = await rollup({
       input,
+      // @ts-expect-error @rollup/plugin-commonjs types describe its ES module build as CommonJS
       plugins: [commonjs({ extensions: ['.cts'] }), swc({ cwd: DATA_DIR })],
     });
     const res = await bundle.generate({ exports: 'auto' });
@@ -37,6 +38,7 @@ describe('plugin', () => {
     const rollup = _require('rollup').rollup;
     const bundle = await rollup({
       input,
+      // @ts-expect-error @rollup/plugin-commonjs types describe its ES module build as CommonJS
       plugins: [commonjs({ extensions: ['.cts'] }), swc({ cwd: DATA_DIR, tsconfig: 'tsconfig.es5.json' })],
     });
     const res = await bundle.generate({ exports: 'auto' });
@@ -52,6 +54,7 @@ describe('plugin', () => {
     const rollup = _require('rollup').rollup;
     const bundle = await rollup({
       input,
+      // @ts-expect-error @rollup/plugin-commonjs types describe its ES module build as CommonJS
       plugins: [commonjs({ extensions: ['.cts'] }), swc({ cwd: DATA_DIR, tsconfig })],
     });
     const res = await bundle.generate({ exports: 'auto' });
